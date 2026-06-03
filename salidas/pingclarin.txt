@@ -1,0 +1,12 @@
+
+Haciendo ping a clarin.com [104.18.6.141] con 32 bytes de datos:
+Respuesta desde 104.18.6.141: bytes=32 tiempo=4ms TTL=57
+Respuesta desde 104.18.6.141: bytes=32 tiempo=4ms TTL=57
+Respuesta desde 104.18.6.141: bytes=32 tiempo=3ms TTL=57
+Respuesta desde 104.18.6.141: bytes=32 tiempo=3ms TTL=57
+
+Estad¡sticas de ping para 104.18.6.141:
+    Paquetes: enviados = 4, recibidos = 4, perdidos = 0
+    (0% perdidos),
+Tiempos aproximados de ida y vuelta en milisegundos:
+    M¡nimo = 3ms, M ximo = 4ms, Media = 3ms
